@@ -1,0 +1,21 @@
+{
+  "name": "webminiprojects",
+  "version": "1.0.0",
+  "description": "",
+  "main": "todocli.js",
+  "type":"module",
+  "scripts": {
+    "start": "node todocli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prakash-1705/webminiprojects.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/prakash-1705/webminiprojects/issues"
+  },
+  "homepage": "https://github.com/prakash-1705/webminiprojects#readme"
+}
